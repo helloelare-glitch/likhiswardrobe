@@ -1,14 +1,16 @@
 import { supabaseAnon, supabaseService } from "./supabase";
+import { shippingConfigFromSettings, type ShippingConfig } from "./shipping";
 
 export interface SiteSettings {
-  shippingChargePaise: number | null; // null = NEEDS CONFIRMATION, checkout blocked
+  shipping: ShippingConfig; // zone defaults exist — checkout no longer blocked by shipping
   whatsappNumber: string | null;
   announcement: string | null;
 }
 export async function getSettings(): Promise<SiteSettings> {
-  const envShipping = process.env.SHIPPING_CHARGE_PAISE ? parseInt(process.env.SHIPPING_CHARGE_PAISE, 10) : null;
   const fallback: SiteSettings = {
-    shippingChargePaise: Number.isFinite(envShipping as number) ? envShipping : null,
+    shipping: shippingConfigFromSettings({
+      shipping_charge_paise: process.env.SHIPPING_CHARGE_PAISE ?? null,
+    }),
     whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || null,
     announcement: process.env.NEXT_PUBLIC_ANNOUNCEMENT || null,
   };
@@ -16,10 +18,10 @@ export async function getSettings(): Promise<SiteSettings> {
   if (!db) return fallback;
   try {
     const { data } = await db.from("settings").select("key,value");
-    if (!data) return fallback;
+    if (!data || data.length === 0) return fallback;
     const map = Object.fromEntries(data.map((r: any) => [r.key, r.value]));
     return {
-      shippingChargePaise: map.shipping_charge_paise != null ? Number(map.shipping_charge_paise) : fallback.shippingChargePaise,
+      shipping: shippingConfigFromSettings(map),
       whatsappNumber: map.whatsapp_number || fallback.whatsappNumber,
       announcement: map.announcement || fallback.announcement,
     };

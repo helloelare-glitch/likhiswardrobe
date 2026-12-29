@@ -39,7 +39,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW002",
@@ -79,7 +80,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW003",
@@ -119,7 +121,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW004",
@@ -157,7 +160,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW005",
@@ -195,7 +199,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW006",
@@ -233,7 +238,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW007",
@@ -271,7 +277,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW008",
@@ -309,7 +316,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW009",
@@ -347,7 +355,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW010",
@@ -385,7 +394,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW011",
@@ -423,7 +433,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW012",
@@ -461,7 +472,8 @@
           "stock": 0
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW013",
@@ -499,7 +511,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW014",
@@ -539,7 +552,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW015",
@@ -577,7 +591,8 @@
           "stock": 0
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW016",
@@ -615,7 +630,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW017",
@@ -653,7 +669,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW018",
@@ -691,7 +708,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW019",
@@ -729,7 +747,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW020",
@@ -767,7 +786,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW021",
@@ -805,7 +825,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW022",
@@ -843,7 +864,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW023",
@@ -881,7 +903,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW024",
@@ -919,7 +942,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW025",
@@ -957,7 +981,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW026",
@@ -995,7 +1020,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW027",
@@ -1033,7 +1059,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW028",
@@ -1071,7 +1098,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW029",
@@ -1109,7 +1137,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW030",
@@ -1147,7 +1176,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW031",
@@ -1185,7 +1215,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW032",
@@ -1223,7 +1254,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW033",
@@ -1261,7 +1293,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW034",
@@ -1299,7 +1332,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW035",
@@ -1337,7 +1371,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW036",
@@ -1375,7 +1410,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW037",
@@ -1413,7 +1449,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW038",
@@ -1451,7 +1488,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW039",
@@ -1489,7 +1527,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW040",
@@ -1527,7 +1566,8 @@
           "stock": 0
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW041",
@@ -1565,7 +1605,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW042",
@@ -1603,7 +1644,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW043",
@@ -1641,7 +1683,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW044",
@@ -1679,7 +1722,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW045",
@@ -1717,7 +1761,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW046",
@@ -1755,7 +1800,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW047",
@@ -1793,7 +1839,8 @@
           "stock": 0
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW048",
@@ -1831,7 +1878,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW049",
@@ -1869,7 +1917,8 @@
           "stock": 0
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW050",
@@ -1907,7 +1956,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW051",
@@ -1945,7 +1995,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     },
     {
       "code": "LW052",
@@ -1983,7 +2034,8 @@
           "stock": 1
         }
       ],
-      "isActive": true
+      "isActive": true,
+      "weightGrams": 500
     }
   ]
 }

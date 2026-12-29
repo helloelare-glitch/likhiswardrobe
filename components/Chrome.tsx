@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CATEGORIES } from "@/lib/types";
 import { getSettings, whatsappLink } from "@/lib/settings";
+import AuthNav from "./AuthNav";
 
 export async function Header() {
   const s = await getSettings();
@@ -16,6 +17,7 @@ export async function Header() {
           <Link href="/shop?collection=sale" className="font-semibold text-rose hover:text-gold">Sale</Link>
         </nav>
         <div className="flex items-center gap-2">
+          <AuthNav />
           <Link href="/shop" className="btn-outline !px-4 !py-2 md:hidden">Shop</Link>
           <a href="https://www.instagram.com/likhiswardrobe" target="_blank" rel="noreferrer" className="btn-outline !px-4 !py-2">Instagram</a>
         </div>

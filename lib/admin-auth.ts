@@ -10,7 +10,7 @@ export async function requireAdmin(req: Request): Promise<{ email: string } | nu
   const { data, error } = await client.auth.getUser(token);
   const email = data?.user?.email?.toLowerCase();
   if (error || !email) return null;
-  const allow = (process.env.ADMIN_EMAILS ?? "").split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
+  const allow = (process.env.ADMIN_EMAILS ?? "likhiswardrobe@gmail.com").split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
   if (allow.includes(email)) return { email };
   const db = supabaseService();
   if (db) {

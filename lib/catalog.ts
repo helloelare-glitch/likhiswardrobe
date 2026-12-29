@@ -16,7 +16,7 @@ export async function getProducts(): Promise<CatalogResult> {
     try {
       const { data, error } = await db
         .from("products")
-        .select("id,code,name,slug,price_paise,discount_price_paise,description,fabric,is_active,is_new_arrival,is_sale,categories(name),product_images(url,sort_order),product_variants(size,colour,stock,reserved)")
+        .select("id,code,name,slug,price_paise,discount_price_paise,description,fabric,is_active,is_new_arrival,is_sale,weight_grams,categories(name),product_images(url,sort_order),product_variants(size,colour,stock,reserved)")
         .eq("is_active", true)
         .order("code");
       if (!error && data && data.length > 0) {
@@ -27,7 +27,7 @@ export async function getProducts(): Promise<CatalogResult> {
           description: r.description ?? "", fabric: r.fabric ?? "",
           images: (r.product_images ?? []).sort((a: any, b: any) => a.sort_order - b.sort_order).map((i: any) => i.url),
           variants: (r.product_variants ?? []).map((v: any) => ({ size: v.size, colour: v.colour ?? "", stock: v.stock, reserved: v.reserved ?? 0 })),
-          isActive: r.is_active, isNewArrival: r.is_new_arrival, isSale: r.is_sale,
+          isActive: r.is_active, isNewArrival: r.is_new_arrival, isSale: r.is_sale, weightGrams: r.weight_grams ?? 500,
         }));
         return { products, source: "database" };
       }

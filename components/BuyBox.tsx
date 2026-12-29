@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import type { Product } from "@/lib/types";
+import { supabaseBrowser } from "@/lib/supabase-browser";
 
 export default function BuyBox({ product }: { product: Product }) {
   const router = useRouter();
@@ -13,12 +14,20 @@ export default function BuyBox({ product }: { product: Product }) {
   const sizes = product.variants.filter((v) => !colour || v.colour === colour);
   const selected = sizes.find((v) => v.size === size);
   const available = selected ? selected.stock - (selected.reserved ?? 0) : 0;
-  function buy() {
+  async function buy() {
     if (!size) return setError("Please select a size first.");
     if (available < qty) return setError("That size does not have enough stock.");
     const q = new URLSearchParams({ code: product.code, size, qty: String(qty) });
     if (colour) q.set("colour", colour);
-    router.push(`/checkout?${q}`);
+    const checkout = `/checkout?${q}`;
+    // Login is required to place an order. In preview mode (Supabase not
+    // configured) checkout stays viewable with its honest setup notice.
+    const supabase = supabaseBrowser();
+    if (supabase) {
+      const { data } = await supabase.auth.getSession();
+      if (!data.session) return router.push(`/login?next=${encodeURIComponent(checkout)}`);
+    }
+    router.push(checkout);
   }
   return (
     <div className="mt-6 space-y-5">
@@ -50,7 +59,7 @@ export default function BuyBox({ product }: { product: Product }) {
       </div>
       {error && <p className="rounded-xl bg-rose/20 px-4 py-3 text-sm font-medium">{error}</p>}
       <button onClick={buy} className="btn-primary w-full !py-4 !text-base tracking-widest">BUY NOW</button>
-      <p className="text-center text-xs text-cocoa/55">Prepaid only · UPI, cards & net banking via Razorpay · No Cash on Delivery</p>
+      <p className="text-center text-xs text-cocoa/55">Login with Google or mobile OTP to order · Prepaid only · UPI, cards & net banking via Razorpay · No Cash on Delivery</p>
     </div>
   );
 }

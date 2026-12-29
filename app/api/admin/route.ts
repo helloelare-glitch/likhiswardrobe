@@ -73,18 +73,31 @@ export async function POST(req: NextRequest) {
         const p = body.product;
         if (!p?.code || !p?.name || !p?.category_id || !(p.price_paise > 0))
           return NextResponse.json({ error: "Code, name, category and MRP are required." }, { status: 400 });
+        if (p.discount_price_paise != null && !(p.discount_price_paise > 0 && p.discount_price_paise < p.price_paise))
+          return NextResponse.json({ error: "Sale price must be lower than MRP." }, { status: 400 });
         const row = { code: p.code.toUpperCase(), name: p.name, slug: p.slug || `${slugify(p.name)}-${p.code.toLowerCase()}`,
           category_id: p.category_id, price_paise: p.price_paise, discount_price_paise: p.discount_price_paise ?? null,
+          weight_grams: Math.max(50, Math.min(10000, Math.round(p.weight_grams ?? 500))),
           description: p.description ?? "", fabric: p.fabric ?? "", is_active: p.is_active !== false,
           is_new_arrival: !!p.is_new_arrival, is_sale: p.discount_price_paise != null, updated_at: new Date().toISOString() };
         const { data, error } = p.id
           ? await db.from("products").update(row).eq("id", p.id).select("id").single()
           : await db.from("products").insert(row).select("id").single();
         if (error) throw error;
-        for (const v of p.variants ?? [])
+        const submitted = (p.variants ?? []).filter((v: any) => v.size?.trim());
+        for (const v of submitted)
           await db.from("product_variants").upsert(
-            { product_id: data.id, size: v.size, colour: v.colour ?? "", stock: Math.max(0, v.stock | 0) },
+            { product_id: data.id, size: v.size.trim(), colour: (v.colour ?? "").trim(), stock: Math.max(0, v.stock | 0) },
             { onConflict: "product_id,size,colour" });
+        // Remove variants the admin deleted in the form (keep row if it has
+        // reservations/history that blocks deletion — zero its stock instead).
+        const { data: existingVariants } = await db.from("product_variants").select("id,size,colour").eq("product_id", data.id);
+        for (const ev of existingVariants ?? []) {
+          if (!submitted.some((v: any) => v.size.trim() === ev.size && (v.colour ?? "").trim() === ev.colour)) {
+            const { error: delErr } = await db.from("product_variants").delete().eq("id", ev.id);
+            if (delErr) await db.from("product_variants").update({ stock: 0 }).eq("id", ev.id);
+          }
+        }
         if (Array.isArray(p.imageUrls)) {
           await db.from("product_images").delete().eq("product_id", data.id);
           for (const [i, url] of p.imageUrls.filter(Boolean).entries())

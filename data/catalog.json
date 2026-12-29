@@ -1,0 +1,1989 @@
+{
+  "generatedFrom": "LikhisWardrobe Manager catalog, verified 29 Dec 2026",
+  "products": [
+    {
+      "code": "LW001",
+      "name": "Green and white lotus design",
+      "slug": "green-and-white-lotus-design-lw001",
+      "category": "Short tops",
+      "pricePaise": 59900,
+      "discountPricePaise": 49900,
+      "description": "",
+      "images": [
+        "/products/LW001.jpg"
+      ],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW002",
+      "name": "Jumka design",
+      "slug": "jumka-design-lw002",
+      "category": "Short tops",
+      "pricePaise": 59900,
+      "discountPricePaise": 49900,
+      "description": "",
+      "images": [
+        "/products/LW002.jpg"
+      ],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW003",
+      "name": "Elephant and umbrella design",
+      "slug": "elephant-and-umbrella-design-lw003",
+      "category": "Short tops",
+      "pricePaise": 59900,
+      "discountPricePaise": 49900,
+      "description": "",
+      "images": [
+        "/products/LW003.jpg"
+      ],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW004",
+      "name": "Corset dancing doll design",
+      "slug": "corset-dancing-doll-design-lw004",
+      "category": "Short tops",
+      "pricePaise": 54900,
+      "discountPricePaise": 44900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW005",
+      "name": "Blue collar",
+      "slug": "blue-collar-lw005",
+      "category": "Short tops",
+      "pricePaise": 59900,
+      "discountPricePaise": 49900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW006",
+      "name": "Black back thread design",
+      "slug": "black-back-thread-design-lw006",
+      "category": "Short tops",
+      "pricePaise": 64900,
+      "discountPricePaise": 54900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW007",
+      "name": "Corset grey flowers",
+      "slug": "corset-grey-flowers-lw007",
+      "category": "Short tops",
+      "pricePaise": 64900,
+      "discountPricePaise": 54900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW008",
+      "name": "Black and red shorttop",
+      "slug": "black-and-red-shorttop-lw008",
+      "category": "Short tops",
+      "pricePaise": 57900,
+      "discountPricePaise": 47900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW009",
+      "name": "White floral sleevles",
+      "slug": "white-floral-sleevles-lw009",
+      "category": "Short tops",
+      "pricePaise": 57900,
+      "discountPricePaise": 47900,
+      "description": "Sleeves seperate",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW010",
+      "name": "Alia cut red",
+      "slug": "alia-cut-red-lw010",
+      "category": "Short tops",
+      "pricePaise": 69900,
+      "discountPricePaise": 59900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW011",
+      "name": "Peplum dark blue",
+      "slug": "peplum-dark-blue-lw011",
+      "category": "Short tops",
+      "pricePaise": 59900,
+      "discountPricePaise": 49900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW012",
+      "name": "Peplumn marron",
+      "slug": "peplumn-marron-lw012",
+      "category": "Short tops",
+      "pricePaise": 59900,
+      "discountPricePaise": 49900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 0
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW013",
+      "name": "Mustard yellow floral Corset",
+      "slug": "mustard-yellow-floral-corset-lw013",
+      "category": "Short tops",
+      "pricePaise": 59900,
+      "discountPricePaise": 49900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW014",
+      "name": "Coffee peplum top",
+      "slug": "coffee-peplum-top-lw014",
+      "category": "Short tops",
+      "pricePaise": 46900,
+      "discountPricePaise": 36900,
+      "description": "",
+      "images": [
+        "/products/LW014.jpg"
+      ],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW015",
+      "name": "Mustard orange",
+      "slug": "mustard-orange-lw015",
+      "category": "Single piece",
+      "pricePaise": 59900,
+      "discountPricePaise": 49900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 0
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW016",
+      "name": "Grey single piece",
+      "slug": "grey-single-piece-lw016",
+      "category": "Single piece",
+      "pricePaise": 49900,
+      "discountPricePaise": 39900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW017",
+      "name": "Maroon single piece",
+      "slug": "maroon-single-piece-lw017",
+      "category": "Single piece",
+      "pricePaise": 49900,
+      "discountPricePaise": 39900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW018",
+      "name": "Orange single piece",
+      "slug": "orange-single-piece-lw018",
+      "category": "Single piece",
+      "pricePaise": 49900,
+      "discountPricePaise": 39900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW019",
+      "name": "Dark Blue single piece set",
+      "slug": "dark-blue-single-piece-set-lw019",
+      "category": "Single piece",
+      "pricePaise": 49900,
+      "discountPricePaise": 39900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW020",
+      "name": "Purple kurti",
+      "slug": "purple-kurti-lw020",
+      "category": "Single piece",
+      "pricePaise": 49900,
+      "discountPricePaise": 39900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW021",
+      "name": "Green single piece",
+      "slug": "green-single-piece-lw021",
+      "category": "Single piece",
+      "pricePaise": 49900,
+      "discountPricePaise": 39900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW022",
+      "name": "Dark red single",
+      "slug": "dark-red-single-lw022",
+      "category": "Single piece",
+      "pricePaise": 49900,
+      "discountPricePaise": 39900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW023",
+      "name": "Blue floral",
+      "slug": "blue-floral-lw023",
+      "category": "Single piece",
+      "pricePaise": 49900,
+      "discountPricePaise": 39900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW024",
+      "name": "Festive black",
+      "slug": "festive-black-lw024",
+      "category": "Single piece",
+      "pricePaise": 59900,
+      "discountPricePaise": 49900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW025",
+      "name": "Green vatican",
+      "slug": "green-vatican-lw025",
+      "category": "2 piece",
+      "pricePaise": 79900,
+      "discountPricePaise": 69900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW026",
+      "name": "Pink 2 piece",
+      "slug": "pink-2-piece-lw026",
+      "category": "2 piece",
+      "pricePaise": 69900,
+      "discountPricePaise": 59900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW027",
+      "name": "Rose 2 piece",
+      "slug": "rose-2-piece-lw027",
+      "category": "2 piece",
+      "pricePaise": 69900,
+      "discountPricePaise": 59900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW028",
+      "name": "Half white 2 piece",
+      "slug": "half-white-2-piece-lw028",
+      "category": "2 piece",
+      "pricePaise": 69900,
+      "discountPricePaise": 59900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW029",
+      "name": "White and blue",
+      "slug": "white-and-blue-lw029",
+      "category": "2 piece",
+      "pricePaise": 69900,
+      "discountPricePaise": 59900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW030",
+      "name": "Greeen cotton 2 piece",
+      "slug": "greeen-cotton-2-piece-lw030",
+      "category": "2 piece",
+      "pricePaise": 64900,
+      "discountPricePaise": 54900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW031",
+      "name": "Heavy rayon navy blue",
+      "slug": "heavy-rayon-navy-blue-lw031",
+      "category": "2 piece",
+      "pricePaise": 69900,
+      "discountPricePaise": 59900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW032",
+      "name": "Dark red",
+      "slug": "dark-red-lw032",
+      "category": "2 piece",
+      "pricePaise": 74900,
+      "discountPricePaise": 64900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW033",
+      "name": "Black collar 2 piece",
+      "slug": "black-collar-2-piece-lw033",
+      "category": "2 piece",
+      "pricePaise": 79900,
+      "discountPricePaise": 69900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW034",
+      "name": "Light red 2 piece",
+      "slug": "light-red-2-piece-lw034",
+      "category": "2 piece",
+      "pricePaise": 64900,
+      "discountPricePaise": 54900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW035",
+      "name": "Dark blue rayon",
+      "slug": "dark-blue-rayon-lw035",
+      "category": "2 piece",
+      "pricePaise": 64900,
+      "discountPricePaise": 54900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 2
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW036",
+      "name": "Coffee colour rayon",
+      "slug": "coffee-colour-rayon-lw036",
+      "category": "2 piece",
+      "pricePaise": 64900,
+      "discountPricePaise": 54900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW037",
+      "name": "Green vatican 2 piece",
+      "slug": "green-vatican-2-piece-lw037",
+      "category": "2 piece",
+      "pricePaise": 74900,
+      "discountPricePaise": 64900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW038",
+      "name": "Vatican dress",
+      "slug": "vatican-dress-lw038",
+      "category": "2 piece",
+      "pricePaise": 79900,
+      "discountPricePaise": 69900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW039",
+      "name": "Collar 2 piece set",
+      "slug": "collar-2-piece-set-lw039",
+      "category": "2 piece",
+      "pricePaise": 79900,
+      "discountPricePaise": 69900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW040",
+      "name": "White floral",
+      "slug": "white-floral-lw040",
+      "category": "2 piece",
+      "pricePaise": 69900,
+      "discountPricePaise": 59900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 0
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW041",
+      "name": "Vatican maroon",
+      "slug": "vatican-maroon-lw041",
+      "category": "2 piece",
+      "pricePaise": 89900,
+      "discountPricePaise": 79900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW042",
+      "name": "Half white floral",
+      "slug": "half-white-floral-lw042",
+      "category": "2 piece",
+      "pricePaise": 69900,
+      "discountPricePaise": 59900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW043",
+      "name": "Khadi cotton",
+      "slug": "khadi-cotton-lw043",
+      "category": "2 piece",
+      "pricePaise": 69900,
+      "discountPricePaise": 59900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW044",
+      "name": "Raw silk maroon",
+      "slug": "raw-silk-maroon-lw044",
+      "category": "3 piece",
+      "pricePaise": 119900,
+      "discountPricePaise": 109900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW045",
+      "name": "Dhabu cotton red",
+      "slug": "dhabu-cotton-red-lw045",
+      "category": "3 piece",
+      "pricePaise": 119900,
+      "discountPricePaise": 109900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW046",
+      "name": "Raw silk blue",
+      "slug": "raw-silk-blue-lw046",
+      "category": "3 piece",
+      "pricePaise": 119900,
+      "discountPricePaise": 109900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW047",
+      "name": "Mulcotton 3 piece",
+      "slug": "mulcotton-3-piece-lw047",
+      "category": "3 piece",
+      "pricePaise": 119900,
+      "discountPricePaise": 109900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 0
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW048",
+      "name": "Floral orange",
+      "slug": "floral-orange-lw048",
+      "category": "3 piece",
+      "pricePaise": 119900,
+      "discountPricePaise": 109900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW049",
+      "name": "Khadi cotton 3 piece set",
+      "slug": "khadi-cotton-3-piece-set-lw049",
+      "category": "3 piece",
+      "pricePaise": 114900,
+      "discountPricePaise": 104900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 2
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 0
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW050",
+      "name": "Silk green 3 piece set",
+      "slug": "silk-green-3-piece-set-lw050",
+      "category": "3 piece",
+      "pricePaise": 99900,
+      "discountPricePaise": 89900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW051",
+      "name": "Mustard green dark 3 piece",
+      "slug": "mustard-green-dark-3-piece-lw051",
+      "category": "3 piece",
+      "pricePaise": 79900,
+      "discountPricePaise": 69900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    },
+    {
+      "code": "LW052",
+      "name": "Maxi dress",
+      "slug": "maxi-dress-lw052",
+      "category": "Single piece",
+      "pricePaise": 89900,
+      "discountPricePaise": 79900,
+      "description": "",
+      "images": [],
+      "variants": [
+        {
+          "size": "S",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "M",
+          "colour": "",
+          "stock": 1
+        },
+        {
+          "size": "L",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "XL",
+          "colour": "",
+          "stock": 0
+        },
+        {
+          "size": "XXL",
+          "colour": "",
+          "stock": 1
+        }
+      ],
+      "isActive": true
+    }
+  ]
+}

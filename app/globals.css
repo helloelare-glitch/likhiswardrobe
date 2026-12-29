@@ -1,0 +1,11 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html { scroll-behavior: smooth; }
+body { background:#FBF7F0; color:#4A3728; font-family: system-ui,-apple-system,"Segoe UI",sans-serif; }
+.font-display { font-family: Georgia,"Times New Roman",serif; letter-spacing:.01em; }
+.btn-primary { @apply inline-flex items-center justify-center rounded-full bg-cocoa text-ivory px-7 py-3 text-sm font-semibold tracking-wide transition hover:bg-gold disabled:opacity-50 disabled:cursor-not-allowed; }
+.btn-outline { @apply inline-flex items-center justify-center rounded-full border border-cocoa/40 px-6 py-2.5 text-sm font-medium transition hover:border-gold hover:text-gold; }
+.input { @apply w-full rounded-xl border border-beige bg-ivory px-4 py-3 text-sm outline-none focus:border-gold focus:ring-2 focus:ring-gold/20; }
+.label { @apply block text-xs font-semibold uppercase tracking-wider text-cocoa/60 mb-1.5; }
+.card { @apply rounded-3xl bg-ivory border border-beige/70 shadow-[0_2px_16px_rgba(74,55,40,0.06)]; }
+.fade-in { animation: fade .5s ease both; }
+@keyframes fade { from { opacity:0; transform:translateY(8px);} to { opacity:1; transform:none;} }
